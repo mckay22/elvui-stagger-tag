@@ -1,0 +1,9 @@
+## Interface: 120001
+## Title: ElvUI Stagger Tags
+## Notes: Adds stagger percentage and value tags for Brewmaster Monks in ElvUI
+## Author: Custom
+## Version: 1.0
+## RequiredDeps: ElvUI
+## DefaultState: Enabled
+
+core.lua
